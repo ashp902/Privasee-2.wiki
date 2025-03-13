@@ -1,6 +1,6 @@
 Welcome to the Privasee wiki!
 
-# 📸 Private
+# 📸 Privasee
 ## Overview
 This web application connects to Google Photos and uses the Google Vision API to detect Personally Identifiable Information (PII) in images. It automatically tags such content as sensitive and can optionally blur it to enhance privacy.
 
