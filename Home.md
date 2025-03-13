@@ -12,5 +12,5 @@ This web application connects to Google Photos and uses the Google Vision API to
 * User Control – View, confirm, or override detected PII before applying blurring.
 * Privacy-Focused – No images are stored on servers; everything is processed in real-time.
 
-##Mockup
+## Mockup
 ![image](https://github.com/user-attachments/assets/6f5ff1b5-aa89-439f-99db-7f99ef33ee43)
