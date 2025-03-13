@@ -13,4 +13,4 @@ This web application connects to Google Photos and uses the Google Vision API to
 * Privacy-Focused – No images are stored on servers; everything is processed in real-time.
 
 ## Interface Mockup
-![image](https://github.com/user-attachments/assets/c433298b-173d-45f2-8b53-a91479f71587)
+![422452565-6f5ff1b5-aa89-439f-99db-7f99ef33ee43](https://github.com/user-attachments/assets/d4b93379-ce76-4e6e-94f8-6a63d9e90eef)
