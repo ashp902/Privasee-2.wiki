@@ -6,7 +6,7 @@ This web application connects to Google Photos and uses the Google Vision API to
 
 ## Features
 * Google Photos Integration – Securely access and analyze images from your Google Photos library.
-* PII Detection – Uses Google Vision API to recognize sensitive data such as faces, text (OCR), and documents.
+* PII Detection – Uses Google Vision API to recognize sensitive data such as text (OCR), and documents.
 * Auto-Tagging – Marks detected PII-containing images as sensitive.
 * Blurring & Redaction – Option to automatically blur detected sensitive content.
 * User Control – View, confirm, or override detected PII before applying blurring.
