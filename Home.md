@@ -11,7 +11,7 @@ This web application connects to Google Photos and uses the Google Vision API to
 * Blurring & Redaction – Option to automatically blur detected sensitive content.
 * User Control – View, confirm, or override detected PII before applying blurring.
 * Privacy-Focused – No images are stored on servers; everything is processed in real-time.
-* Remember what is not sensitive - Deatisl of images tagged as not sensitive by users will be stored in database to avoid redundancy.
+* Smart Memory - Deatisl of images tagged as not sensitive by users will be stored in database to avoid redundancy.
 
 ## Systems Diagram
 ![image](https://github.com/user-attachments/assets/205ea1ae-bb01-493e-a075-739c25324da0)
