@@ -14,7 +14,7 @@ This web application connects to Google Photos and uses the Google Vision API to
 * Smart Memory - Deatisl of images tagged as not sensitive by users will be stored in database to avoid redundancy.
 
 ## System Diagram
-![System Diagram](https://github.com/user-attachments/assets/112e7dff-c043-4c10-901d-755a535e9c64)
+<img width="928" alt="image" src="https://github.com/user-attachments/assets/77d1900f-32ef-4b26-a5e4-71b83bcf1984" />
 
 ## Component Diagram
 ![image](https://github.com/user-attachments/assets/205ea1ae-bb01-493e-a075-739c25324da0)
