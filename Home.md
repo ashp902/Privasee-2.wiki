@@ -13,6 +13,9 @@ This web application connects to Google Photos and uses the Google Vision API to
 * Privacy-Focused – No images are stored on servers; everything is processed in real-time.
 * Smart Memory - Deatisl of images tagged as not sensitive by users will be stored in database to avoid redundancy.
 
+## System Diagram
+![System Diagram](https://github.com/user-attachments/assets/112e7dff-c043-4c10-901d-755a535e9c64)
+
 ## Component Diagram
 ![image](https://github.com/user-attachments/assets/205ea1ae-bb01-493e-a075-739c25324da0)
 
