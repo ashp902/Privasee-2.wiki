@@ -21,7 +21,7 @@ Homepage (after login)
 <img width="1191" alt="image" src="https://github.com/user-attachments/assets/0dd695de-0757-44c6-a7cb-8b6b71a27db4" />
 
 Look at what is sensitive in each image and take appropriate actions
-<img width="981" alt="image" src="https://github.com/user-attachments/assets/98cf7974-6f18-4d3b-af0e-180dd6784662" />
+<img width="848" alt="image" src="https://github.com/user-attachments/assets/ab1e413b-ab5c-46a2-b14f-990d810107b4" />
 
 
 
