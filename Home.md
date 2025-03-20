@@ -4,6 +4,9 @@ Welcome to the Privasee wiki!
 ## Overview
 This web application connects to Google Photos and uses the Google Vision API to detect Personally Identifiable Information (PII) in images. Information that can uniquely identify individuals like Social Security Numbers, Driver's License Number, Employee ID, License Plate Number or sensitive data like Debit/Card Information, Screenshots of Passwords etc all come under PII. It automatically tags such content as sensitive and can optionally blur it to enhance privacy.
 
+## User Flow
+A user connects the Google Photos Account to the application and grants permission to access the photos. The Application then performs Optical Character Recognition (OCR) on the photos and Forwards the recognized text to Gemini AI, which determines if the text is sensitive data or not. If a text is tagged as sensitive, that image is then displayed on the dashboard along with the possible sensitive text. The user can then decide if the image should be blurred or they can tag it as not sensitive. If tagged as not sensitive the details of the image are stored in a database, so as to avoid repeated recognition by the application. If the user chooses to blur the image, that blurred image replaced the original image in their Google Photos Account.
+
 ## Features
 * Google Photos Integration – Securely access and analyze images from your Google Photos library.
 * PII Detection – Uses Google Vision API to recognize sensitive data such as text (OCR), and documents.
