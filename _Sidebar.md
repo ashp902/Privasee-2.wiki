@@ -7,3 +7,4 @@
 - [Code](https://github.com/ashp902/Privasee/wiki/Code)
 - [Database](https://github.com/ashp902/Privasee/wiki/Database)
 - [Youtube Video](https://github.com/ashp902/Privasee/wiki/Youtube-Video)
+- [Limitations](https://github.com/ashp902/Privasee/wiki/Limitations)
