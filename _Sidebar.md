@@ -1,7 +1,7 @@
 # Privasee Wiki
 
-- [Proposal](https://github.com/ashp902/Privasee/wiki)
-- [Introduction](https://github.com/ashp902/Privasee/wiki/Introduction)
+- [Proposal](https://github.com/ashp902/Privasee/wiki/Proposal)
+- [Introduction](https://github.com/ashp902/Privasee/wiki/)
 - [Description](https://github.com/ashp902/Privasee/wiki/Description)
 - [Demonstration](https://github.com/ashp902/Privasee/wiki/Demonstration)
 - [Code](https://github.com/ashp902/Privasee/wiki/Code)
