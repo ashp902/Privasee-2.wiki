@@ -6,7 +6,7 @@
 
 * /models: Mongoose schemas
 
-* .env.production: API keys (excluded from GitHub)
+* .env: API keys (excluded from GitHub)
 
 ## Key Features Implemented
 
