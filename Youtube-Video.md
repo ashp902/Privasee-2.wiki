@@ -1,6 +1,6 @@
 # [Video Link]()
 
-# Transcipt
+# Transcript
 ### Project Introduction  
 The goal of Privasee is to give users more control over their online privacy by using AI to detect and blur sensitive text embedded in images—such as Social Security Numbers, emails, addresses, or phone numbers. Users can log in with their Google account, fetch their photos, and the app uses Google Vision and Gemini to detect and classify text as sensitive.
 
