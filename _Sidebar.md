@@ -6,5 +6,6 @@
 - [Demonstration](https://github.com/ashp902/Privasee/wiki/Demonstration)
 - [Code](https://github.com/ashp902/Privasee/wiki/Code)
 - [Database](https://github.com/ashp902/Privasee/wiki/Database)
+- [Analytics & Logging](https://github.com/ashp902/Privasee/wiki/Analytics-&-Logging
 - [Youtube Video](https://github.com/ashp902/Privasee/wiki/Youtube-Video)
 - [Limitations](https://github.com/ashp902/Privasee/wiki/Limitations)
