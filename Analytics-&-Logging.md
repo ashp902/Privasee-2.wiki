@@ -1,5 +1,3 @@
-# Analytics & Logging Report
-
 ## **Section 1: Google Analytics**
 
 ### Summary of Implementation
