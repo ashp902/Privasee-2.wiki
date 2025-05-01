@@ -5,12 +5,10 @@ Privasee is a privacy-first photo scanning tool that uses the Google Vision API 
 
 [URL to the Application](https://privasee-67838979048.us-west1.run.app)
 
-<code style="color : red">**Note: The Application has not yet been verified by Google. So, please click on 'Advanced' and then 'Go to privasee...' to access it.**</code>
-
-<code style="color : red">**Note: The Analysis of google photos takes quite a while, please be patient, it works. Thanks for your patience!!**</code>
-
 ```diff
-- hello
+- **Note: The Application has not yet been verified by Google. So, please click on 'Advanced' and then 'Go to privasee...' to access it.**
+
+- **Note: The Analysis of google photos takes quite a while, please be patient, it works. Thanks for your patience!!**
 ```
 
 ## Team Members
