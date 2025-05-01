@@ -1,3 +1,5 @@
+## Limitations
+
 ### 1. Image Count Limit (20 images per session)
 
 Due to limited compute power available on Google Cloud Run and the real-time demands of running OCR and Gemini classification on images, the application currently processes a maximum of **20 images per user session**. This constraint helps avoid timeouts, excessive memory usage, and API quota exhaustion during batch processing. Future improvements could include background queuing, pagination, or asynchronous processing for large libraries.
