@@ -1,31 +1,38 @@
 ### Database
 
-#### MongoDB Setup
+#### Firestore Setup
 
-- **Database**: `privasee`  
-- **Collection**: `SensitiveImages`  
+- **Database**: Firestore (in Native mode)
+- **Collection**: `SensitiveImages`
+- **Document ID**: `imageId` (used as the unique identifier)
 - **Fields**:
-  - `imageId` (string): Unique identifier from Google Photos
+  - `imageId` (string): Google Photos image ID (same as document ID)
   - `status` (string): Either `"Sensitive"` or `"Not Sensitive"`
-  - `createdAt`, `updatedAt`: Automatically added timestamps
+  - `updatedAt` (timestamp): UNIX timestamp for when the document was last modified
 
-#### Schema Code
+#### Firestore Logic
+
+Firestore is schemaless, but our code behaves as follows when saving:
 
 ```js
-const mongoose = require('mongoose');
+await imagesRef.doc(imageId).set({
+  imageId,
+  status,
+  updatedAt: Date.now()
+});
+```
 
-const SensitiveImageSchema = new mongoose.Schema({
-  imageId: { type: String, required: true, unique: true },
-  status: { type: String, enum: ['Sensitive', 'Not Sensitive'], required: true },
-}, { timestamps: true });
+Retrieving marked IDs:
 
-module.exports = mongoose.model('SensitiveImage', SensitiveImageSchema);
+```js
+const snapshot = await imagesRef.get();
+const markedIds = snapshot.docs.map(doc => doc.id);
 ```
 
 #### Backend Endpoints Used
 
 - `GET /get-marked-images`  
-  Retrieves all image IDs previously marked by the user to avoid re-processing.
+  Queries all documents in the `SensitiveImages` collection and returns their IDs to skip already-labeled images.
 
 - `POST /mark-sensitive`  
-  Stores whether a given image is sensitive or not, as labeled by the user.
+  Creates or updates a Firestore document with `imageId` and `status`, storing whether the image is sensitive or not.
