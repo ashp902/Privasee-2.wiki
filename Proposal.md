@@ -1,6 +1,3 @@
-Welcome to the Privasee wiki!
-
-# 📸 Privasee
 ## Overview
 This web application connects to Google Photos and uses the Google Vision API to detect Personally Identifiable Information (PII) in images. Information that can uniquely identify individuals like Social Security Numbers, Driver's License Number, Employee ID, License Plate Number or sensitive data like Debit/Card Information, Screenshots of Passwords etc all come under PII. It automatically tags such content as sensitive and can optionally blur it to enhance privacy.
 
