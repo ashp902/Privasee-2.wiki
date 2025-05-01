@@ -16,7 +16,7 @@ A user connects the Google Photos Account to the application and grants permissi
 ## System Diagram
 <img width="928" alt="image" src="https://github.com/user-attachments/assets/77d1900f-32ef-4b26-a5e4-71b83bcf1984" />
 
-## Component Diagram
+## Architecture
 ![image](https://github.com/user-attachments/assets/205ea1ae-bb01-493e-a075-739c25324da0)
 
 ## Interface Mockup
